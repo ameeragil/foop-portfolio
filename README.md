@@ -69,7 +69,7 @@ The program that almost made me give up was the School Coop Item inheritance act
 ### Topic 4: Classes and Objects
 - **What I learned:** I learned how to create classes and objects, use constructors, and split a program into a blueprint class and a main class.
 - **What was hard, and what helped:** Working on the School Coop Item activity was challenging at first since it was the first time I had to manage two separate files ([CoopItem.java](04-Classes-and-Objects/School%20Coop%20Item/CoopItem.java) and [Main.java](04-Classes-and-Objects/School%20Coop%20Item/Main.java)) for one program. Reviewing the class materials helped me see how both files connect.
-- **My best program here:** [CoopItem.java](04-Classes-and-Objects/School%20Coop%20Item/CoopItem.java) and [Main.java](04-Classes-and-Objects/School%20Coop%20Item/Main.java)
+- **My best program here:** [Main.java](04-Classes-and-Objects/School%20Coop%20Item/Main.java) and [CoopItem.java](04-Classes-and-Objects/School%20Coop%20Item/CoopItem.java)
 
 ### Topic 5: Inheritance
 - **What I learned:** I learned how subclasses inherit from a parent class using `extends`, how `super` works, and how to override methods for more specific classes.
