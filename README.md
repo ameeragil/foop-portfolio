@@ -84,4 +84,4 @@ The program that almost made me give up was the School Coop Item inheritance act
 Yes, Pre-CS helped me a lot. I am much more sure about taking BSIT now because I want to pursue cybersecurity, specifically digital forensics, and I honestly don't think I would be suitable for other courses. Going through this strand confirmed that I am on the right track.
 
 ### My advice to an incoming Grade 11 Pre-CS learner
-Always practice coding instead of just memorizing it. Also, don't use AI blindly—if you ask AI for help, make sure you actually study what it gave you instead of copying the answers without understanding how they work.
+Always practice coding instead of just memorizing it. Also, don't use AI blindly; if you ask AI for help, make sure you actually study what it gave you instead of copying the answers without understanding how they work.
