@@ -12,7 +12,7 @@ public class Agil{
         int travelMins = input.nextInt();
         double budget = input.nextDouble();
         
-        double totalFare = (FARE * people) * 2; // times 2 because they ride going there and coming back
+        double totalFare = (FARE * people) * 2;
         double totalFee = FEE * people;
         double total = totalFare + totalFee + COTTAGE;
         double costPerPerson = total / people;
