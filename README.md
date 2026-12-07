@@ -58,7 +58,7 @@ The program that almost made me give up was the School Coop Item inheritance act
 
 ### Topic 2: Control Structures
 - **What I learned:** I learned how to control the flow of a program using `if-else`, `switch`, loops, and nested loops.
-- **What was hard, and what helped:** Condo Unit Numbers was the hardest activity for me because nested loops can get confusing to trace. Trying different ways to structure the loops until I found the right solution helped me figure it out.
+- **What was hard, and what helped:** [Condo Unit Numbers](02-Control-Structures/Nested%20Loops%2C%20break%20and%20continue/Condo%20Unit%20Numbers/agil.java) was the hardest activity for me because nested loops can get confusing to trace. Trying different ways to structure the loops until I found the right solution helped me figure it out.
 - **My best program here:** [Canteen Meal Order](02-Control-Structures/Control%20Structures%20Proper%20%28If-Else%2C%20If-ElseIf-Else%2C%20Switch%29/Canteen%20Meal%20Order/agil.java) — I like this one because `switch` is a clean alternative to `if-else` for menu-style choices, and I enjoy using it.
 
 ### Topic 3: Methods and Arrays
