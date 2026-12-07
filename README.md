@@ -64,7 +64,7 @@ The program that almost made me give up was the School Coop Item inheritance act
 ### Topic 3: Methods and Arrays
 - **What I learned:** I learned how to organize code into methods and store multiple values using one-dimensional arrays.
 - **What was hard, and what helped:** Grade Classification was the hardest activity here because it combined an `if-else` statement inside a loop, which was tricky for me compared to the other activity. Reading and reviewing the courseware materials helped me understand how to put them together.
-- **My best program here:** [Grade Classification (`agil.java`)](03-Methods-and-Arrays/Grade%20Classificiation/agil.java)
+- **My best program here:** [Grade Classification (`agil.java`)](03-Methods-and-Arrays/Grade%20Classification/agil.java)
 
 ### Topic 4: Classes and Objects
 - **What I learned:** I learned how to create classes and objects, use constructors, and split a program into a blueprint class and a main class.
