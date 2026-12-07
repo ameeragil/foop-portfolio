@@ -42,7 +42,7 @@ Before this strand, I thought programming was just about memorizing and typing c
 Now, programming for me is much more than that. You have to be practical instead of just relying on theory, and you really need to be detail-oriented because even one small mistake can break the whole program.
 
 ### The program I'm proudest of
-The program I'm proudest of is [Hello World (`Agil.java`)](01-Java-Basics/Hello%20World/Agil.java). It may be simple, but it was my very first Java program ever, and it marks the start of my programming journey.
+The program I'm proudest of is [Hello World](01-Java-Basics/Hello%20World/Agil.java). It may be simple, but it was my very first Java program ever, and it marks the start of my programming journey.
 
 ### The program that almost made me give up
 The program that almost made me give up was the School Coop Item inheritance activity, which used [CoopItem.java](05-Inheritance/School%20Coop%20Item%20%28Inheritance%29/CoopItem.java), [Book.java](05-Inheritance/School%20Coop%20Item%20%28Inheritance%29/Book.java), and [Uniform.java](05-Inheritance/School%20Coop%20Item%20%28Inheritance%29/Uniform.java). Having to write and connect three separate files just to make one program work was overwhelming at first, but I managed to finish it after going back and reviewing the materials.
@@ -54,17 +54,17 @@ The program that almost made me give up was the School Coop Item inheritance act
 ### Topic 1: Java Basics
 - **What I learned:** I learned how to declare variables, use different operators for calculations, format printed output, and get input from the user.
 - **What was hard, and what helped:** The Samal Day Trip Budget (Hard) activity was the hardest because it needed a lot of calculations. What helped me was just keeping at it and trying different operations until I got the exact output the program needed.
-- **My best program here:** [Samal Day Trip Budget (`Agil.java`)](01-Java-Basics/Samal%20Day%20Trip%20Budget%20%28Hard%29/Agil.java)
+- **My best program here:** [Samal Day Trip Budget](01-Java-Basics/Samal%20Day%20Trip%20Budget%20%28Hard%29/Agil.java)
 
 ### Topic 2: Control Structures
 - **What I learned:** I learned how to control the flow of a program using `if-else`, `switch`, loops, and nested loops.
 - **What was hard, and what helped:** Condo Unit Numbers was the hardest activity for me because nested loops can get confusing to trace. Trying different ways to structure the loops until I found the right solution helped me figure it out.
-- **My best program here:** [Canteen Meal Order (`agil.java`)](02-Control-Structures/Control%20Structures%20Proper%20%28If-Else%2C%20If-ElseIf-Else%2C%20Switch%29/Canteen%20Meal%20Order/agil.java) — I like this one because `switch` is a clean alternative to `if-else` for menu-style choices, and I enjoy using it.
+- **My best program here:** [Canteen Meal Order](02-Control-Structures/Control%20Structures%20Proper%20%28If-Else%2C%20If-ElseIf-Else%2C%20Switch%29/Canteen%20Meal%20Order/agil.java) — I like this one because `switch` is a clean alternative to `if-else` for menu-style choices, and I enjoy using it.
 
 ### Topic 3: Methods and Arrays
 - **What I learned:** I learned how to organize code into methods and store multiple values using one-dimensional arrays.
 - **What was hard, and what helped:** Grade Classification was the hardest activity here because it combined an `if-else` statement inside a loop, which was tricky for me compared to the other activity. Reading and reviewing the courseware materials helped me understand how to put them together.
-- **My best program here:** [Grade Classification (`agil.java`)](03-Methods-and-Arrays/Grade%20Classification/agil.java)
+- **My best program here:** [Grade Classification](03-Methods-and-Arrays/Grade%20Classification/agil.java)
 
 ### Topic 4: Classes and Objects
 - **What I learned:** I learned how to create classes and objects, use constructors, and split a program into a blueprint class and a main class.
