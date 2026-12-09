@@ -1,6 +1,6 @@
 # Topic 1: Java Basics
 
-## Sample Run ([Samal Day Trip Budget](01-Java-Basics/Samal%20Day%20Trip%20Budget%20%28Hard%29/Agil.java))
+## Sample Run ([Samal Day Trip Budget](https://github.com/ameeragil/foop-portfolio/blob/main/01-Java-Basics/Samal%20Day%20Trip%20Budget%20(Hard)/Agil.java))
 ```text
 Ameer Agil
 7
