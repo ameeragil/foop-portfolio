@@ -1,6 +1,6 @@
 # Topic 4: Classes and Objects
 
-## Sample Run ([Main.java](04-Classes-and-Objects/School%20Coop%20Item/Main.java) and [CoopItem.java](04-Classes-and-Objects/School%20Coop%20Item/CoopItem.java))
+## Sample Run ([Main.java](https://github.com/ameeragil/foop-portfolio/blob/main/04-Classes-and-Objects/School%20Coop%20Item/Main.java) and [CoopItem.java](https://github.com/ameeragil/foop-portfolio/blob/main/04-Classes-and-Objects/School%20Coop%20Item/CoopItem.java))
 ```text
 Pen
 10.00
