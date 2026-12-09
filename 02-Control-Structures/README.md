@@ -1,6 +1,6 @@
 # Topic 2: Control Structures
 
-## Sample Run ([Canteen Meal Order](02-Control-Structures/Control%20Structures%20Proper%20%28If-Else%2C%20If-ElseIf-Else%2C%20Switch%29/Canteen%20Meal%20Order/agil.java))
+## Sample Run ([Canteen Meal Order](https://github.com/ameeragil/foop-portfolio/blob/main/02-Control-Structures/Control%20Structures%20Proper%20(If-Else%2C%20If-ElseIf-Else%2C%20Switch)/Canteen%20Meal%20Order/agil.java))
 ```text
 1
 6
