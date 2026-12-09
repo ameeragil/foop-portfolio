@@ -45,7 +45,7 @@ Now, programming for me is much more than that. You have to be practical instead
 The program I'm proudest of is [Hello World](01-Java-Basics/Hello%20World/Agil.java). It may be simple, but it was my very first Java program ever, and it marks the start of my programming journey.
 
 ### The program that almost made me give up
-The program that almost made me give up was the School Coop Item inheritance activity, which used [CoopItem.java](05-Inheritance/School%20Coop%20Item%20%28Inheritance%29/CoopItem.java), [Book.java](05-Inheritance/School%20Coop%20Item%20%28Inheritance%29/Book.java), and [Uniform.java](05-Inheritance/School%20Coop%20Item%20%28Inheritance%29/Uniform.java). Having to write and connect three separate files just to make one program work was overwhelming at first, but I managed to finish it after going back and reviewing the materials.
+The program that almost made me give up was the [School Coop Item inheritance](https://github.com/ameeragil/foop-portfolio/tree/main/05-Inheritance) activity, which used [CoopItem.java](05-Inheritance/School%20Coop%20Item%20%28Inheritance%29/CoopItem.java), [Book.java](05-Inheritance/School%20Coop%20Item%20%28Inheritance%29/Book.java), and [Uniform.java](05-Inheritance/School%20Coop%20Item%20%28Inheritance%29/Uniform.java). Having to write and connect three separate files just to make one program work was overwhelming at first, but I managed to finish it after going back and reviewing the materials.
 
 ---
 
