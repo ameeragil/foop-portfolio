@@ -1,6 +1,6 @@
 # Topic 5: Inheritance
 
-## Sample Run ([CoopItem.java](https://github.com/ameeragil/foop-portfolio/blob/main/05-Inheritance/School%20Coop%20Item%20(Inheritance)/CoopItem.java), [Book.java](https://github.com/ameeragil/foop-portfolio/blob/main/05-Inheritance/School%20Coop%20Item%20(Inheritance)/Book.java), and [Uniform.java](https://github.com/ameeragil/foop-portfolio/blob/main/05-Inheritance/School%20Coop%20Item%20(Inheritance)/Uniform.java)
+## Sample Run ([CoopItem.java](https://github.com/ameeragil/foop-portfolio/blob/main/05-Inheritance/School%20Coop%20Item%20(Inheritance)/CoopItem.java), [Book.java](https://github.com/ameeragil/foop-portfolio/blob/main/05-Inheritance/School%20Coop%20Item%20(Inheritance)/Book.java), and [Uniform.java](https://github.com/ameeragil/foop-portfolio/blob/main/05-Inheritance/School%20Coop%20Item%20(Inheritance)/Uniform.java))
 
 ```text
 Shirt
