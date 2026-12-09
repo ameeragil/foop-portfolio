@@ -1,6 +1,6 @@
 # Topic 3: Methods and Arrays
 
-## Sample Run ([Grade Classification](03-Methods-and-Arrays/Grade%20Classification/agil.java))
+## Sample Run ([Grade Classification](https://github.com/ameeragil/foop-portfolio/blob/main/03-Methods-and-Arrays/Grade%20Classification/agil.java))
 ```text
 5
 89
